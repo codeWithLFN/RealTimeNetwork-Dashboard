@@ -24,7 +24,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run dashboard.py
 ```
 
-If capture fails with a permission error, configure only the necessary capture privileges for the local environment rather than exposing an elevated dashboard publicly. Capture traffic only on interfaces you are authorized to monitor. The optional geographic lookup sends source IP addresses to an external service; use synthetic traffic in demonstrations and do not collect private network data unnecessarily.
+If capture fails with a permission error, configure only the necessary capture privileges for the local environment rather than exposing an elevated dashboard publicly. Capture traffic only on interfaces you are authorized to monitor. The capture processor automatically attempts geographical lookups of source IP addresses using an external service; use synthetic traffic in demonstrations and do not collect private network data unnecessarily.
 
 ## Technologies
 
